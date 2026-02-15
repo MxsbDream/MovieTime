@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MovieTime</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        margin: 0;
+        background: #0a0c10;
+        color: #fff;
+        font-family: Arial, sans-serif;
+    }
+    .header {
+        padding: 18px;
+        background: #11141a;
+        border-bottom: 1px solid #1f232c;
+        font-size: 22px;
+        font-weight: bold;
+    }
+    .header span { color: #ff6b00; }
+
+    .grid {
+        padding: 18px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 14px;
+    }
+
+    .card {
+        background: #141820;
+        border: 1px solid #222630;
+        border-radius: 6px;
+        padding: 10px;
+        cursor: pointer;
+    }
+    .card:hover { border-color: #ff6b00; }
+
+    .poster {
+        width: 100%;
+        height: 220px;
+        background: #000;
+        border-radius: 4px;
+        margin-bottom: 8px;
+    }
+
+    .title {
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+
+    .desc {
+        font-size: 12px;
+        color: #aaa;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">Movie<span>Time</span></div>
+
+<div class="grid">
+
+    <!-- Le Voyage dans la Lune -->
+    <div class="card" onclick="openMovie('https://archive.org/download/LeVoyageDansLaLune1902/LeVoyageDansLaLune1902.mp4')">
+        <div class="poster" style="background:url('https://upload.wikimedia.org/wikipedia/commons/5/5e/Le_Voyage_dans_la_lune.jpg');background-size:cover;"></div>
+        <div class="title">Le Voyage dans la Lune (1902)</div>
+        <div class="desc">Film français de Méliès – VF muette</div>
+    </div>
+
+    <!-- La Nuit des morts-vivants VF -->
+    <div class="card" onclick="openMovie('https://archive.org/download/night_of_the_living_dead/night_of_the_living_dead_1968_french.mp4')">
+        <div class="poster" style="background:url('https://upload.wikimedia.org/wikipedia/commons/7/75/Night_of_the_Living_Dead_%281968%29_poster.jpg');background-size:cover;"></div>
+        <div class="title">La Nuit des morts-vivants (1968)</div>
+        <div class="desc">Version française – Domaine public</div>
+    </div>
+
+    <!-- Big Buck Bunny VF -->
+    <div class="card" onclick="openMovie('https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_720p_surround_french.mp4')">
+        <div class="poster" style="background:url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Big.Buck.Bunny.-.Opening.Screen.png/640px-Big.Buck.Bunny.-.Opening.Screen.png');background-size:cover;"></div>
+        <div class="title">Big Buck Bunny (2008)</div>
+        <div class="desc">Film open-source – VF</div>
+    </div>
+
+    <!-- Sintel VF -->
+    <div class="card" onclick="openMovie('https://download.blender.org/durian/movies/sintel-1024-surround-french.mp4')">
+        <div class="poster" style="background:url('https://upload.wikimedia.org/wikipedia/commons/3/3c/Sintel_poster.jpg');background-size:cover;"></div>
+        <div class="title">Sintel (2010)</div>
+        <div class="desc">Animation open-source – VF</div>
+    </div>
+
+    <!-- Tears of Steel VF -->
+    <div class="card" onclick="openMovie('https://download.blender.org/ED/tears_of_steel/tearsofsteel_720p_french.mp4')">
+        <div class="poster" style="background:url('https://upload.wikimedia.org/wikipedia/commons/1/1a/Tears_of_Steel_poster.jpg');background-size:cover;"></div>
+        <div class="title">Tears of Steel (2012)</div>
+        <div class="desc">Science-fiction – VF</div>
+    </div>
+
+</div>
+
+<script>
+function openMovie(url) {
+    window.location.href = url;
+}
+</script>
+
+</body>
+</html>
